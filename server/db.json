@@ -1,0 +1,518 @@
+{
+  "users": [
+    {
+      "email": "shivakumaryadav.j1168@gmail.com",
+      "password": "$2a$10$5uQ8MOnC.ZdFqDX9zto/FOyIufUre0xiWeIhsXxYOaICxXIabgNja",
+      "name": "Shiva",
+      "mobile": "9632147852",
+      "id": 1
+    },
+    {
+      "email": "shiva@gmail.com",
+      "password": "$2a$10$VZhIy479GlsH3ehpiqlwn.MfpHPrhv69.c3oJ0/HIaxwHuEIYw9e2",
+      "name": "Shivar",
+      "mobile": "9874563210",
+      "id": 2
+    },
+    {
+      "email": "shivakumar@gmail.com",
+      "password": "$2a$10$yYKMYuwMxBLKOXKujVsf2OfMXraeNKFA.qpEnaXKJiu3V4HIvcRay",
+      "name": "Sshi",
+      "mobile": "9874563214",
+      "id": 3
+    },
+    {
+      "email": "Qwe@gmail.com",
+      "password": "$2a$10$AvEckv4A8SbAd6y3ijnR1uuPNDD48ys8T3e4sYx5sHXe4My4/sYrq",
+      "name": "Jgdsdfg",
+      "mobile": "8965412300",
+      "id": 4
+    },
+    {
+      "email": "shashankchintu144@gmail.com",
+      "password": "$2a$10$d4O96MGjXG7wGHiFtbShzeYcRBcbQ/rr12KmUO.oE6QzzqhrQOonC",
+      "name": "shashank chintu",
+      "mobile": "9988776655",
+      "id": 5
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Electronics"
+    },
+    {
+      "id": 2,
+      "name": "Fashion"
+    },
+    {
+      "id": 3,
+      "name": "Accessories"
+    },
+    {
+      "id": 4,
+      "name": "Home & Kitchen"
+    },
+    {
+      "id": 5,
+      "name": "Books"
+    },
+    {
+      "id": 6,
+      "name": "Sports & Fitness"
+    },
+    {
+      "id": 7,
+      "name": "Beauty & Care"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "description": "Wireless headphones with clear sound.",
+      "price": 1499,
+      "categoryId": 1,
+      "image": "https://images.openai.com/static-rsc-4/ecinr-pe65eQHzW-t-tK640rtRNAEoUsXOmpO0I82oQfkkRjR8tQ7uPkxn4knnso38fUCeAOuXyyOX5I4nTmR03SgLv9FmCEEIYkY276XCueXFj-ia3o1saki0zoM48eqJZHppfHVBfvNbjTJMkqDXQ1jKnKIMIqnC77u3ATosmDUHzthZQRrJP8GYcj-IQ3?purpose=fullsize"
+    },
+    {
+      "id": 2,
+      "name": "Bluetooth Speaker",
+      "description": "Portable Bluetooth speaker.",
+      "price": 1999,
+      "categoryId": 1,
+      "image": "https://m.media-amazon.com/images/I/81KKWBrgd2L._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Smart Watch",
+      "description": "Smart watch with fitness tracking.",
+      "price": 2499,
+      "categoryId": 1,
+      "image": "https://www.fastrack.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw472776ec/images/Fastrack/Catalog/38184PP02K_1.jpg?sw=600&sh=600"
+    },
+    {
+      "id": 4,
+      "name": "Wireless Mouse",
+      "description": "Wireless mouse for computers.",
+      "price": 599,
+      "categoryId": 1,
+      "image": "https://shop.zebronics.com/cdn/shop/files/Zeb-Blanc-100-Black-pic1.jpg?v=1772884342&width=2000"
+    },
+    {
+      "id": 5,
+      "name": "USB Keyboard",
+      "description": "Comfortable USB keyboard.",
+      "price": 899,
+      "categoryId": 1,
+      "image": "https://urx.co.in/cdn/shop/files/Frost_Blue-1.jpg?v=1783163092&width=2048"
+    },
+    {
+      "id": 6,
+      "name": "USB Headset",
+      "description": "Headset with microphone.",
+      "price": 799,
+      "categoryId": 1,
+      "image": "https://images.openai.com/static-rsc-4/ecinr-pe65eQHzW-t-tK640rtRNAEoUsXOmpO0I82oQfkkRjR8tQ7uPkxn4knnso38fUCeAOuXyyOX5I4nTmR03SgLv9FmCEEIYkY276XCueXFj-ia3o1saki0zoM48eqJZHppfHVBfvNbjTJMkqDXQ1jKnKIMIqnC77u3ATosmDUHzthZQRrJP8GYcj-IQ3?purpose=fullsize"
+    },
+    {
+      "id": 7,
+      "name": "Power Bank",
+      "description": "Portable charging power bank.",
+      "price": 1299,
+      "categoryId": 1,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUzoxFd2qmdSZZ74yErz8OnQNFZczrbNc04foBoEOW1Q&s=10"
+    },
+    {
+      "id": 8,
+      "name": "USB Flash Drive",
+      "description": "Storage drive for files.",
+      "price": 499,
+      "categoryId": 1,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPmrNNeWO19OrhxF_tYVSWncPRJUaPQSFGNq04CijXxg&s=10"
+    },
+    {
+      "id": 9,
+      "name": "Men T-Shirt",
+      "description": "Casual cotton T-shirt.",
+      "price": 499,
+      "categoryId": 2,
+      "image": "https://nobero.com/cdn/shop/files/ManhattanNewYork-NYC.jpg?v=1772531579"
+    },
+    {
+      "id": 10,
+      "name": "Men Jeans",
+      "description": "Regular fit denim jeans.",
+      "price": 1199,
+      "categoryId": 2,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyko4V9LiOXzMQe12-LngAqPUJyrqRqA97ggfLSCvQXv0hFd6GALTADInB&s=10"
+    },
+    {
+      "id": 11,
+      "name": "Casual Shirt",
+      "description": "Casual shirt for everyday wear.",
+      "price": 899,
+      "categoryId": 2,
+      "image": "https://m.media-amazon.com/images/I/61igu61ee4L._AC_UY350_.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Sports Shoes",
+      "description": "Comfortable sports shoes.",
+      "price": 1799,
+      "categoryId": 2,
+      "image": "https://relaxofootwear.com/cdn/shop/files/SN1167G-PWNG-1.jpg?v=1790138758&width=533"
+    },
+    {
+      "id": 13,
+      "name": "Hoodie",
+      "description": "Comfortable casual hoodie.",
+      "price": 1299,
+      "categoryId": 2,
+      "image": "https://assets.ajio.com/medias/sys_master/root/20241118/csNp/673b6cbbc148fa1b30d4a51c/-473Wx593H-700772623-wine-MODEL.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Formal Trousers",
+      "description": "Formal trousers for office wear.",
+      "price": 1099,
+      "categoryId": 2,
+      "image": "https://assets.myntassets.com/assets/images/2026/JULY/24/W8PbIn9R_96b3b4e3fa174db2954993c9d30bc4c5.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Leather Wallet",
+      "description": "Simple everyday wallet.",
+      "price": 699,
+      "categoryId": 3,
+      "image": "https://i.ebayimg.com/images/g/IDsAAOSw2XZf28Sa/s-l1200.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Sunglasses",
+      "description": "Classic style sunglasses.",
+      "price": 599,
+      "categoryId": 3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGmOmyg4_wzEXbAu0DhOUmXg29urk2J4cdY_1NTZ_VWw&s=10"
+    },
+    {
+      "id": 17,
+      "name": "Backpack",
+      "description": "Daily use backpack.",
+      "price": 999,
+      "categoryId": 3,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZHsL6dr1qAQhOPFWUuVzN0aP_BufjAjOK9R4nYIfJiYYpJH7xhsl_3J8&s=10"
+    },
+    {
+      "id": 18,
+      "name": "Wrist Watch",
+      "description": "Classic analog wrist watch.",
+      "price": 1499,
+      "categoryId": 3,
+      "image": "https://cdn.ewshopping.com/uploads/product/f1b7ac77-700d-4953-8cdd-65af0ad0ab0b.webp"
+    },
+    {
+      "id": 19,
+      "name": "Cap",
+      "description": "Casual cotton cap.",
+      "price": 299,
+      "categoryId": 3,
+      "image": "https://www.jackjones.in/cdn/shop/files/902170402_g0_03e426f4-d3e4-44e8-9988-ce5ef317e25b.jpg?v=1754380855&width=2048"
+    },
+    {
+      "id": 20,
+      "name": "Belt",
+      "description": "Classic everyday belt.",
+      "price": 499,
+      "categoryId": 3,
+      "image": "https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/25021546/2025/2/19/f1ed2d61-e50a-4b04-aea1-bff262f3f7b51739977091448-CONTACTS-Men-Adjustable-Autolock-Buckle-Leather-Casual-Belt--1.jpg"
+    },
+    {
+      "id": 21,
+      "name": "Slim Laptop 15\"",
+      "description": "Lightweight 15-inch laptop for work and study.",
+      "price": 42999,
+      "categoryId": 1,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGWMiCBW4-qQ8Yy6_4NJXG-vNRQNPxEty8fPwAawe3GMACgO6qxLre9LTi&s=10"
+    },
+    {
+      "id": 22,
+      "name": "Digital Camera",
+      "description": "Compact camera with 4K video recording.",
+      "price": 28999,
+      "categoryId": 1,
+      "image": "https://sm.pcmag.com/t/pcmag_uk/guide/t/the-best-d/the-best-digital-cameras-for-2026_h7pd.1200.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Women Summer Dress",
+      "description": "Light and breezy dress for warm days.",
+      "price": 1099,
+      "categoryId": 2,
+      "image": "https://cdn.shopify.com/s/files/1/0840/2540/9814/files/Summer_Cotton_Dresses_for_Women.jpg?v=1766468098"
+    },
+    {
+      "id": 24,
+      "name": "Leather Jacket",
+      "description": "Classic jacket with a smooth finish.",
+      "price": 3499,
+      "categoryId": 2,
+      "image": "https://devotedstore.com/cdn/shop/files/5_aabcc465-e25f-406b-8efa-da76f851cbfe.png?v=1772819840"
+    },
+    {
+      "id": 25,
+      "name": "Leather Handbag",
+      "description": "Spacious handbag for everyday use.",
+      "price": 1899,
+      "categoryId": 3,
+      "image": "https://i.etsystatic.com/16178494/r/il/3db57b/2644615902/il_570xN.2644615902_cs4u.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Woolen Muffler",
+      "description": "Soft muffler to keep you warm.",
+      "price": 449,
+      "categoryId": 3,
+      "image": "https://cdn.shopaccino.com/ajoobaa/products/hand-knitted-stylish-winter-muffler-for-women---multi-899004_l.jpg?v=751"
+    },
+    {
+      "id": 27,
+      "name": "Non-Stick Cookware Set",
+      "description": "Durable non-stick pots and pans set.",
+      "price": 2499,
+      "categoryId": 4,
+      "image": "https://5.imimg.com/data5/SELLER/Default/2023/9/339831914/AE/RF/XL/138985375/nonstick-cookware-set.jpg"
+    },
+    {
+      "id": 28,
+      "name": "Electric Kettle",
+      "description": "Fast-boiling kettle with auto shut-off.",
+      "price": 999,
+      "categoryId": 4,
+      "image": "https://myborosil.com/cdn/shop/products/my-borosil-electric-kettles-rio-electric-kettle-1-5l-29496507990154.jpg"
+    },
+    {
+      "id": 29,
+      "name": "Table Lamp",
+      "description": "Warm light lamp for study or bedside.",
+      "price": 799,
+      "categoryId": 4,
+      "image": "https://media-uk.landmarkshops.in/cdn-cgi/image/h=550,w=550,q=85,fit=cover/homecentre/1000012741912-1000012741911_02-2100.jpg"
+    },
+    {
+      "id": 30,
+      "name": "Memory Foam Pillow",
+      "description": "Comfortable pillow with neck support.",
+      "price": 899,
+      "categoryId": 4,
+      "image": "https://spinecure.co.in/cdn/shop/files/Memorypillow1.png?v=1751008614&width=1536"
+    },
+    {
+      "id": 31,
+      "name": "Ceramic Dinner Set",
+      "description": "Elegant dinner plates and bowls set.",
+      "price": 2799,
+      "categoryId": 4,
+      "image": "https://www.urbanspacestore.in/cdn/shop/files/1_21_9cd9ec49-99c4-4260-bfe5-fadd55d05b9a.jpg?v=1757568220"
+    },
+    {
+      "id": 32,
+      "name": "Wall Clock",
+      "description": "Simple and silent wall clock.",
+      "price": 649,
+      "categoryId": 4,
+      "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/wall-clock/f/g/a/-original-imahkfgy8damhghy.jpeg?q=70"
+    },
+    {
+      "id": 33,
+      "name": "Clean Code",
+      "description": "A handbook of agile software craftsmanship.",
+      "price": 899,
+      "categoryId": 5,
+      "image": "https://stancalau.ro/images/articles/clean-code-book-review/CleanCode.jpg"
+    },
+    {
+      "id": 34,
+      "name": "Atomic Habits",
+      "description": "Build good habits and break bad ones.",
+      "price": 549,
+      "categoryId": 5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZMb5krsnCB5_G62keU25cTcnK3TN_yHWKrCIdpLwCjsysFS-HGlVHAVwe&s=10"
+    },
+    {
+      "id": 35,
+      "name": "The Alchemist",
+      "description": "A popular novel about following your dreams.",
+      "price": 349,
+      "categoryId": 5,
+      "image": "https://m.media-amazon.com/images/I/512Ry9JSFCL._AC_UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": 36,
+      "name": "Wings of Fire",
+      "description": "Autobiography of A. P. J. Abdul Kalam.",
+      "price": 399,
+      "categoryId": 5,
+      "image": "https://rukmini1.flixcart.com/image/1500/1500/xif0q/regionalbooks/b/u/p/apl-abdul-kalam-wings-of-fire-an-autobiography-with-arun-tiwari-resized-original-imag7f6uhn6d9fca.jpeg?q=70"
+    },
+    {
+      "id": 37,
+      "name": "Rich Dad Poor Dad",
+      "description": "Lessons about money and investing.",
+      "price": 449,
+      "categoryId": 5,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKAV8Qh8YBr0JyVLqOgl1n-n7gUJm0FegheX4v8lOv4PFPCgRkNTlchto&s=10"
+    },
+    {
+      "id": 38,
+      "name": "Deep Work",
+      "description": "Rules for focused success in a distracted world.",
+      "price": 499,
+      "categoryId": 5,
+      "image": "https://bookmarkandworld.com/cdn/shop/files/WhatsAppImage2024-10-06at3.11.46PM.jpg?v=1728207868"
+    },
+    {
+      "id": 39,
+      "name": "Yoga Mat",
+      "description": "Anti-slip mat for yoga and workouts.",
+      "price": 699,
+      "categoryId": 6,
+      "image": "https://images.meesho.com/images/products/1048194205/uvm6z_512.jpg"
+    },
+    {
+      "id": 40,
+      "name": "Dumbbell Set",
+      "description": "Adjustable dumbbells for home workouts.",
+      "price": 2599,
+      "categoryId": 6,
+      "image": "https://cdn11.bigcommerce.com/s-z6voly6yu7/images/stencil/1028x1028/products/2299/32957/GDR44-SDP-1028px__91137.1781899808.jpg?c=1"
+    },
+    {
+      "id": 41,
+      "name": "Football",
+      "description": "Durable football for match and practice.",
+      "price": 799,
+      "categoryId": 6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEFZUq6DHFuZZChMwyglVfGCzQFLxj2YJAlpz_OU8wLQ&s=10"
+    },
+    {
+      "id": 42,
+      "name": "Cricket Bat",
+      "description": "Well-balanced bat for regular play.",
+      "price": 1999,
+      "categoryId": 6,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0cQN5GwF6qekrHth17g4_K86KsxXYcNJ8_aGwH0sVJy9ucyhdMYWLvPYD&s=10"
+    },
+    {
+      "id": 43,
+      "name": "Skipping Rope",
+      "description": "Speed rope for cardio training.",
+      "price": 299,
+      "categoryId": 6,
+      "image": "https://images.meesho.com/images/products/380475203/xhabv_512.webp?width=512"
+    },
+    {
+      "id": 44,
+      "name": "Sports Water Bottle",
+      "description": "Leak-proof bottle for the gym.",
+      "price": 599,
+      "categoryId": 6,
+      "image": "https://nwscdn.com/media/catalog/product/cache/h900xw900/f/o/forzasportswaterbottle-main.jpg"
+    },
+    {
+      "id": 45,
+      "name": "Face Wash",
+      "description": "Gentle daily face wash.",
+      "price": 249,
+      "categoryId": 7,
+      "image": "https://www.simpleskincare.in/cdn/shop/files/Refreshing_Face_Wash_150ml_Pack_of_2_1200x1200.jpg?v=1721644541"
+    },
+    {
+      "id": 46,
+      "name": "Perfume",
+      "description": "Long-lasting everyday fragrance.",
+      "price": 1299,
+      "categoryId": 7,
+      "image": "https://rukminim3.flixcart.com/image/480/480/xif0q/perfume/z/0/d/100-scent-ocean-long-lasting-perfume-eau-de-parfum-ajmal-women-original-imahh3nejggwcvp6.jpeg?q=90"
+    },
+    {
+      "id": 47,
+      "name": "Body Lotion",
+      "description": "Moisturising lotion for soft skin.",
+      "price": 399,
+      "categoryId": 7,
+      "image": "https://plumgoodness.com/cdn/shop/files/moodshot_copy_51e866df-93ec-44d4-a64b-7ff30c723fbb.webp?v=1796023100&width=1080"
+    },
+    {
+      "id": 48,
+      "name": "Lipstick",
+      "description": "Smooth matte finish lipstick.",
+      "price": 499,
+      "categoryId": 7,
+      "image": "https://www.reneecosmetics.in/cdn/shop/files/8904473102044_1_703b8d99-1842-47d5-ba37-901c8dcc2a16.jpg?v=1742483452&width=1946"
+    },
+    {
+      "id": 49,
+      "name": "Hair Dryer",
+      "description": "Quick-dry hair dryer with 2 heat settings.",
+      "price": 1199,
+      "categoryId": 7,
+      "image": "https://patternbeauty.com/cdn/shop/files/Blow_Dryer_83a28a6f-843b-4131-8f80-705f648190de.jpg?v=1785199874"
+    },
+    {
+      "id": 50,
+      "name": "Beard Trimmer",
+      "description": "Cordless trimmer with adjustable length.",
+      "price": 1499,
+      "categoryId": 7,
+      "image": "https://hips.hearstapps.com/hmg-prod/images/mhl-razors-291-alt-6614069e2a620.jpg?crop=0.565xw:0.848xh;0.155xw,0.083xh&resize=1200:*"
+    }
+  ],
+  "cart": [
+    {
+      "userId": 4,
+      "productId": 4,
+      "quantity": 1,
+      "id": 1
+    },
+    {
+      "userId": 4,
+      "productId": 4,
+      "quantity": 1,
+      "id": 2
+    }
+  ],
+  "orders": [
+    {
+      "userId": 5,
+      "items": [
+        {
+          "productId": 2,
+          "name": "Bluetooth Speaker",
+          "price": 1999,
+          "image": "https://m.media-amazon.com/images/I/81KKWBrgd2L._AC_UF1000,1000_QL80_.jpg",
+          "quantity": 1
+        },
+        {
+          "productId": 19,
+          "name": "Cap",
+          "price": 299,
+          "image": "https://www.jackjones.in/cdn/shop/files/902170402_g0_03e426f4-d3e4-44e8-9988-ce5ef317e25b.jpg?v=1754380855&width=2048",
+          "quantity": 1
+        }
+      ],
+      "total": 2298,
+      "address": {
+        "fullName": "shashank chintu",
+        "mobile": "9988776655",
+        "addressLine": "asdfghjh",
+        "city": "sd",
+        "state": "sdf",
+        "pincode": "852555"
+      },
+      "status": "Placed",
+      "createdAt": "2026-12-01T08:13:31.022Z",
+      "id": 1
+    }
+  ]
+}

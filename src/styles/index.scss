@@ -1,0 +1,295 @@
+@forward 'reset.scss';
+@forward 'variables.scss';
+@forward 'breakpoints.scss';
+@forward 'flex.scss';
+@forward 'components/cards.scss';
+@forward 'components/elements.scss';
+@forward 'components/tables.scss';
+@forward 'components/forms.scss';
+@forward 'components/buttons.scss';
+@forward 'utilities.scss';
+@forward 'components/layout.scss';
+@forward 'components/notifications.scss';
+@forward 'components/popup.scss';
+@forward 'components/tree.scss';
+@forward 'animations.scss';
+
+// These are for public Launcher pages before Login
+@forward 'pages/public-components';
+@forward 'pages/public';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --app-primary: #0d6efd;
+  --app-bg: #f8f9fa;
+  --app-radius: 0.75rem;
+}
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  background-color: var(--app-bg);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.page-container2 {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.card { border-radius: var(--app-radius); }
+img { max-width: 100%; }
+
+// ---------- Auth pages (login / register) ----------
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;          // breathing room on mobile (360px)
+}
+
+.auth-card {
+  width: 100%;                 // shrinks on small screens
+  max-width: 440px;            // medium width on tablet and desktop
+  border: 0;
+  border-radius: var(--app-radius, 0.75rem);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+
+  &.auth-card--wide {
+    max-width: 560px;          // register has more fields, so slightly wider
+  }
+}
+
+// Optional: normal rounded corners instead of pill shapes
+.auth-card .form-control,
+.auth-card .btn {
+  border-radius: 0.5rem;
+}
+
+// ---------- Product details page ----------
+.product-detail-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.product-detail {
+  background: #fff;
+  border-radius: var(--app-radius, 0.75rem);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    background: #f1f3f5;
+  }
+
+  &__price {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--app-primary, #0d6efd);
+  }
+
+  &__description {
+    color: #6c757d;
+    line-height: 1.6;
+    max-width: 55ch;
+  }
+
+  .btn,
+  .btn-group .btn {
+    border-radius: 0.5rem;
+  }
+}
+
+// =====================================================
+//  THEME: "Fresh Market"  (teal + orange + sunshine)
+// =====================================================
+:root {
+  --ink: #0f2a3d;
+  --brand: #0b7a70;
+  --brand-dark: #085f57;
+  --brand-soft: #dcf2ee;
+  --accent: #ff8a3d;
+  --accent-dark: #f0731f;
+  --sun: #ffc93c;
+  --bg: #f3f7f6;
+  --muted: #5b6b76;
+
+  // Category colors: a category uses --cat-<id mod 6>
+  --cat-0: #0b7a70; // teal
+  --cat-1: #cf3f1a; // coral
+  --cat-2: #6f4fe0; // violet
+  --cat-3: #a85f00; // amber
+  --cat-4: #1b6ec2; // sky
+  --cat-5: #c2377f; // berry
+
+  // Bootstrap 5.3 reads these, so .bg-primary, links, etc. follow the palette
+  --bs-primary: #0b7a70;
+  --bs-primary-rgb: 11, 122, 112;
+  --bs-link-color-rgb: 11, 122, 112;
+  --bs-link-hover-color-rgb: 8, 95, 87;
+  --bs-body-color: #1d2b36;
+  --bs-body-bg: #f3f7f6;
+  --app-bg: #f3f7f6;
+  --app-primary: #0b7a70;
+}
+
+body {
+  background: var(--bg);
+  color: var(--bs-body-color);
+}
+
+h1, h2, h3, h4, h5, h6 { color: var(--ink); }
+
+// ---------- Buttons (also removes the pill shape) ----------
+.btn { border-radius: 0.6rem; font-weight: 600; }
+
+.btn.btn-primary {
+  background-color: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+
+  &:hover,
+  &:focus-visible,
+  &:active {
+    background-color: var(--brand-dark);
+    border-color: var(--brand-dark);
+    color: #fff;
+  }
+  &:disabled,
+  &.disabled {
+    background-color: var(--brand);
+    border-color: var(--brand);
+    opacity: 0.65;
+  }
+}
+
+.btn.btn-outline-primary {
+  color: var(--brand);
+  border-color: var(--brand);
+
+  &:hover,
+  &:active {
+    background-color: var(--brand);
+    border-color: var(--brand);
+    color: #fff;
+  }
+}
+
+// "Place order" uses btn-success, so make it the orange call-to-action
+.btn.btn-success {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--ink);
+
+  &:hover,
+  &:focus-visible,
+  &:active {
+    background-color: var(--accent-dark);
+    border-color: var(--accent-dark);
+    color: var(--ink);
+  }
+  &:disabled {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    opacity: 0.65;
+  }
+}
+
+// ---------- Forms ----------
+.form-control,
+.form-select {
+  border-radius: 0.6rem;
+  border-color: #d5dfe3;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 0.2rem rgba(11, 122, 112, 0.18);
+}
+
+// ---------- Cards ----------
+.card {
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px rgba(15, 42, 61, 0.07);
+}
+.hero {
+  background:
+    radial-gradient(circle at 92% 15%, rgba(255, 138, 61, 0.55) 0, transparent 38%),
+    radial-gradient(circle at 70% 125%, rgba(255, 201, 60, 0.35) 0, transparent 40%),
+    linear-gradient(120deg, var(--ink, #0f2a3d) 0%, var(--brand, #0b7a70) 100%);
+  color: #fff;
+  border-radius: 1.25rem;
+  padding: 2rem 1.5rem 2.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.chip {
+  --cat: var(--brand, #0b7a70);
+  flex: 0 0 auto;
+  border: 1.5px solid var(--cat);
+  background: #fff;
+  color: var(--cat);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+    .chip:hover:not(.active) { background: color-mix(in srgb, var(--cat) 10%, white); }
+    .chip.active { background: var(--cat); color: #fff; }
+.chip:focus-visible,
+.sort select:focus-visible {
+  outline: 3px solid rgba(11, 122, 112, 0.45);
+  outline-offset: 2px;
+}
+
+.cat-badge {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--cat, #0b7a70);
+  background: #fff;
+  background: color-mix(in srgb, var(--cat, #0b7a70) 12%, white);
+}
+
+.product-detail__media { background: #eaf3f1; }
+
+/* Add to Cart = the orange call-to-action */
+.btn.product-detail__cta {
+  background: var(--accent, #ff8a3d);
+  border-color: var(--accent, #ff8a3d);
+  color: var(--ink, #0f2a3d);
+}
+.btn.product-detail__cta:hover:not(:disabled) {
+  background: var(--accent-dark, #f0731f);
+  border-color: var(--accent-dark, #f0731f);
+}
+
+// One place to control the main color of the app
+:root {
+  --header-from: #0f2a3d;
+  --header-to: #085f57;
+  --header-gradient: linear-gradient(100deg, var(--header-from) 0%, var(--header-to) 100%);
+
+  // makes links, pills and other brand-colored items match the header too
+  --brand: #0b7a70;
+  --brand-dark: #085f57;
+}
